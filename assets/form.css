@@ -1,0 +1,37 @@
+.ezzbk { --ezzbk-accent: #0f4c5c; max-width: 560px; }
+.ezzbk__field { margin: 0 0 18px; }
+.ezzbk__field label,
+.ezzbk .ezzbk__times legend { display: block; margin-block-end: 6px; padding: 0; font-size: inherit; font-weight: 600; }
+
+.ezzbk__field input,
+.ezzbk__field select,
+.ezzbk__field textarea {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 46px;
+	padding: 10px 12px;
+	border: 1px solid #7b8494;
+	border-radius: 6px;
+	background-color: #fff;
+	color: #1b1f24;
+	font: inherit;
+	font-size: 16px;
+}
+
+.ezzbk__times { min-width: 0; margin: 0 0 18px; padding: 0; border: 0; }
+.ezzbk .ezzbk__hint { margin: 0; }
+.ezzbk__hint:empty { display: none; }
+.ezzbk__slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; }
+.ezzbk .ezzbk__slots label { position: relative; display: block; margin: 0; padding: 0; cursor: pointer; }
+.ezzbk .ezzbk__slots input[type="radio"] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.ezzbk__slots span { display: block; padding: 11px 6px; border: 1px solid #7b8494; border-radius: 6px; font-size: 15px; text-align: center; }
+.ezzbk__slots input:checked + span { border-color: var(--ezzbk-accent); background: var(--ezzbk-accent); color: #fff; }
+.ezzbk__slots input:focus-visible + span { outline: 3px solid #e09f3e; outline-offset: 2px; }
+
+.ezzbk button { min-height: 48px; padding: 10px 28px; border: 0; border-radius: 6px; background: var(--ezzbk-accent); color: #fff; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.ezzbk button:disabled { opacity: 0.6; cursor: default; }
+.ezzbk__privacy { font-size: 14px; }
+.ezzbk__message { margin-block: 14px 0; color: #a4161a; font-weight: 600; }
+.ezzbk__message.is-success { color: #14532d; }
+.ezzbk__message:empty { display: none; }
+.ezzbk__trap { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
