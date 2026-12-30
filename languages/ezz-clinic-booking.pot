@@ -1,0 +1,191 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ezz-clinic-booking 1.0.0\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ezz-clinic-booking\n"
+
+msgid "The closing time must be after the opening time. The hours were not changed."
+msgstr ""
+
+msgid "The email address is not valid, so it was not changed."
+msgstr ""
+
+msgid "Booking settings"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Put this shortcode in any page to show the booking form:"
+msgstr ""
+
+msgid "Times use the site time zone: %s."
+msgstr ""
+
+msgid "Change it"
+msgstr ""
+
+msgid "Services"
+msgstr ""
+
+msgid "One per line. Leave it empty to hide this field from the form."
+msgstr ""
+
+msgid "Working days"
+msgstr ""
+
+msgid "Opens at"
+msgstr ""
+
+msgid "Closes at"
+msgstr ""
+
+msgid "Appointment length in minutes"
+msgstr ""
+
+msgid "Days open for booking"
+msgstr ""
+
+msgid "Closed dates"
+msgstr ""
+
+msgid "Holidays, one per line, written like 2027-01-25."
+msgstr ""
+
+msgid "Send new requests to"
+msgstr ""
+
+msgid "Leave it empty to send no emails. The email has the time and a link, without patient details."
+msgstr ""
+
+msgid "Delete old bookings after (days)"
+msgstr ""
+
+msgid "Counted from the appointment date. Deletion is permanent. 0 keeps them forever."
+msgstr ""
+
+msgid "Bookings"
+msgstr ""
+
+msgid "Booking"
+msgstr ""
+
+msgid "Search by name"
+msgstr ""
+
+msgid "No bookings yet."
+msgstr ""
+
+msgid "No bookings in the trash."
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "Confirmed"
+msgstr ""
+
+msgid "Completed"
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid "New booking: %s"
+msgstr ""
+
+msgid "A new booking request has arrived. Open it here:"
+msgstr ""
+
+msgid "Loading times…"
+msgstr ""
+
+msgid "No free times on this day. Choose another date."
+msgstr ""
+
+msgid "Sending…"
+msgstr ""
+
+msgid "Your request was sent. The clinic will contact you to confirm the appointment."
+msgstr ""
+
+msgid "Write your name."
+msgstr ""
+
+msgid "Write a valid phone number."
+msgstr ""
+
+msgid "Choose a service."
+msgstr ""
+
+msgid "Choose a date and a time."
+msgstr ""
+
+msgid "This time was just booked. Choose another one."
+msgstr ""
+
+msgid "You sent several requests. Try again in an hour or call the clinic."
+msgstr ""
+
+msgid "The request was not sent. Check your connection and try again."
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Service"
+msgstr ""
+
+msgid "Choose a service"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Notes (optional)"
+msgstr ""
+
+msgid "The clinic uses these details to arrange your appointment."
+msgstr ""
+
+msgid "Privacy policy"
+msgstr ""
+
+msgid "Request appointment"
+msgstr ""
+
+msgid "Turn on JavaScript to book online, or call the clinic."
+msgstr ""
+
+msgid "Appointment"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "All statuses"
+msgstr ""
+
+msgid "Notes"
+msgstr ""
+
+msgid "Cancelling a booking opens its time again."
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Move to trash"
+msgstr ""
+
+msgid "This time is now booked by someone else, so the booking stays cancelled."
+msgstr ""

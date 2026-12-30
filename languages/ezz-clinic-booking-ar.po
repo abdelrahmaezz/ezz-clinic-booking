@@ -1,0 +1,191 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ezz-clinic-booking 1.0.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ezz-clinic-booking\n"
+
+msgid "The closing time must be after the opening time. The hours were not changed."
+msgstr "يجب أن يكون وقت الإغلاق بعد وقت الفتح. لم تتغير المواعيد."
+
+msgid "The email address is not valid, so it was not changed."
+msgstr "البريد الإلكتروني غير صحيح، فلم يتغير."
+
+msgid "Booking settings"
+msgstr "إعدادات الحجز"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Put this shortcode in any page to show the booking form:"
+msgstr "ضع هذا الكود المختصر في أي صفحة لعرض فورم الحجز:"
+
+msgid "Times use the site time zone: %s."
+msgstr "المواعيد بتوقيت الموقع: %s."
+
+msgid "Change it"
+msgstr "تغييره"
+
+msgid "Services"
+msgstr "الخدمات"
+
+msgid "One per line. Leave it empty to hide this field from the form."
+msgstr "خدمة في كل سطر. اتركها فارغة لإخفاء الخانة من الفورم."
+
+msgid "Working days"
+msgstr "أيام العمل"
+
+msgid "Opens at"
+msgstr "يفتح الساعة"
+
+msgid "Closes at"
+msgstr "يغلق الساعة"
+
+msgid "Appointment length in minutes"
+msgstr "مدة الموعد بالدقائق"
+
+msgid "Days open for booking"
+msgstr "عدد الأيام المتاحة للحجز"
+
+msgid "Closed dates"
+msgstr "أيام الإغلاق"
+
+msgid "Holidays, one per line, written like 2027-01-25."
+msgstr "الإجازات، تاريخ في كل سطر، مثل 2027-01-25."
+
+msgid "Send new requests to"
+msgstr "إرسال الطلبات الجديدة إلى"
+
+msgid "Leave it empty to send no emails. The email has the time and a link, without patient details."
+msgstr "اتركه فارغًا لعدم إرسال بريد. الرسالة فيها الموعد ورابط، بدون بيانات المريض."
+
+msgid "Delete old bookings after (days)"
+msgstr "حذف الحجوزات القديمة بعد (أيام)"
+
+msgid "Counted from the appointment date. Deletion is permanent. 0 keeps them forever."
+msgstr "تُحسب من تاريخ الموعد. الحذف نهائي. 0 يعني الاحتفاظ بها دائمًا."
+
+msgid "Bookings"
+msgstr "الحجوزات"
+
+msgid "Booking"
+msgstr "حجز"
+
+msgid "Search by name"
+msgstr "البحث بالاسم"
+
+msgid "No bookings yet."
+msgstr "لا توجد حجوزات بعد."
+
+msgid "No bookings in the trash."
+msgstr "لا توجد حجوزات في سلة المهملات."
+
+msgid "New"
+msgstr "جديد"
+
+msgid "Confirmed"
+msgstr "مؤكد"
+
+msgid "Completed"
+msgstr "تم"
+
+msgid "Cancelled"
+msgstr "ملغي"
+
+msgid "New booking: %s"
+msgstr "حجز جديد: %s"
+
+msgid "A new booking request has arrived. Open it here:"
+msgstr "وصل طلب حجز جديد. افتحه من هنا:"
+
+msgid "Loading times…"
+msgstr "جارٍ تحميل المواعيد…"
+
+msgid "No free times on this day. Choose another date."
+msgstr "لا توجد مواعيد متاحة في هذا اليوم. اختر تاريخًا آخر."
+
+msgid "Sending…"
+msgstr "جارٍ الإرسال…"
+
+msgid "Your request was sent. The clinic will contact you to confirm the appointment."
+msgstr "تم إرسال طلبك. ستتواصل معك العيادة لتأكيد الموعد."
+
+msgid "Write your name."
+msgstr "اكتب اسمك."
+
+msgid "Write a valid phone number."
+msgstr "اكتب رقم تليفون صحيحًا."
+
+msgid "Choose a service."
+msgstr "اختر الخدمة."
+
+msgid "Choose a date and a time."
+msgstr "اختر التاريخ والموعد."
+
+msgid "This time was just booked. Choose another one."
+msgstr "تم حجز هذا الموعد للتو. اختر موعدًا آخر."
+
+msgid "You sent several requests. Try again in an hour or call the clinic."
+msgstr "أرسلت أكثر من طلب. حاول مرة أخرى بعد ساعة أو اتصل بالعيادة."
+
+msgid "The request was not sent. Check your connection and try again."
+msgstr "لم يُرسل الطلب. تأكد من الاتصال بالإنترنت وحاول مرة أخرى."
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Phone"
+msgstr "التليفون"
+
+msgid "Service"
+msgstr "الخدمة"
+
+msgid "Choose a service"
+msgstr "اختر الخدمة"
+
+msgid "Date"
+msgstr "التاريخ"
+
+msgid "Time"
+msgstr "الموعد"
+
+msgid "Notes (optional)"
+msgstr "ملاحظات (اختياري)"
+
+msgid "The clinic uses these details to arrange your appointment."
+msgstr "تستخدم العيادة هذه البيانات لترتيب موعدك."
+
+msgid "Privacy policy"
+msgstr "سياسة الخصوصية"
+
+msgid "Request appointment"
+msgstr "طلب موعد"
+
+msgid "Turn on JavaScript to book online, or call the clinic."
+msgstr "فعّل JavaScript للحجز أونلاين، أو اتصل بالعيادة."
+
+msgid "Appointment"
+msgstr "الموعد"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "All statuses"
+msgstr "كل الحالات"
+
+msgid "Notes"
+msgstr "ملاحظات"
+
+msgid "Cancelling a booking opens its time again."
+msgstr "إلغاء الحجز يفتح موعده مرة أخرى."
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Move to trash"
+msgstr "نقل إلى سلة المهملات"
+
+msgid "This time is now booked by someone else, so the booking stays cancelled."
+msgstr "هذا الموعد محجوز الآن لشخص آخر، لذلك بقي الحجز ملغيًا."
